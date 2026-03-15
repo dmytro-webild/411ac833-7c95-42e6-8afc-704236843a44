@@ -49,7 +49,7 @@ export default function LandingPage() {
           tag="Award-Winning Web Designer"
           tagIcon={Award}
           tagAnimation="slide-up"
-          background={{ variant: "aurora" }}
+          background={{ variant: "radial-gradient" }}
           buttons={[
             { text: "View My Work", href: "#portfolio" },
             { text: "Start Your Project", href: "#contact" }
